@@ -1,3 +1,6 @@
+[![Owner](https://img.shields.io/badge/Owner-stoyanvalchev-emeraldgreen)](https://github.com/stoyanvalchev)
+[![Owner](https://img.shields.io/badge/Owner-zarkobeats-emeraldgreen)](https://github.com/zarkobeats)
+
 ## Overview
 
 This project explores three popular hyperparameter optimization strategies—grid search, random search, and Bayesian optimization.
@@ -24,3 +27,4 @@ To run the `project.ipynb` just click the button Run all in Jupyter notebook!
 ## DIstribution of workload
 
 The distribution of workload is written in the file `distribution_of_workload.txt`
+
